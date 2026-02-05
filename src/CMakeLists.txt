@@ -13,6 +13,7 @@ add_library(myslam SHARED
                                 map.cpp
                                 deeplcd.cpp
                                 loopclosing.cpp
+                                tonemapping.cpp
                             )
 
 

@@ -74,6 +74,12 @@ make
 
 This will create libmyslam.so in /lib folder and the executables in /bin folder.
 
+## Semantic Tone Mapping (ISP)
+
+This repository includes a semantic-adjustable tone mapping module that works
+with 16-bit linear input, segmentation maps, exposure EV, and optional GT
+supervision. See `docs/semantic_tone_mapping.md` for details and usage.
+
 ## Run the example
 
 Up to now I have just written the example to run KITTI Stereo. The main file is at /app/run_kitti_stereo.
